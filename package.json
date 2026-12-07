@@ -1,0 +1,20 @@
+{
+  "name": "chaianddeploy",
+  "version": "1.0.0",
+  "description": "basic deployment tutorial ",
+  "keywords": [
+    "chai",
+    "node"
+  ],
+  "license": "ISC",
+  "author": "piyush chahar",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0"
+  }
+}
